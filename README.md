@@ -15,7 +15,7 @@ Before code I worked in audiovisual production and event coordination, so I'm us
 #### Featured projects
 
 **Desk App** · Desk-booking app ([backend](https://github.com/guillermorejon/desk-app-backend) · [frontend](https://github.com/guillermorejon/desk-app-frontend))
-Built during the last months of my backend internship. Vertical modules (reservation, desk, office, user), each split into domain, application and infrastructure, with Value Objects, domain events and ports and adapters. Sign-in with Microsoft Entra ID (OAuth2 / OIDC), user sync with Microsoft Graph, user search with Apache Lucene, and unit and integration tests with JUnit 5 and Mockito. The frontend is Vue 3 and TypeScript, where I contributed occasionally.
+Built during the last months of my backend internship. Vertical modules (reservation, desk, office, user), each split into domain, application and infrastructure, with Value Objects, domain events and ports and adapters. Sign-in with Microsoft Entra ID (OAuth2 / OIDC), user sync with Microsoft Graph, user search with Apache Lucene, and unit and integration tests with JUnit 5 and Mockito. The frontend is Vue 3 and TypeScript.
 `Java 21` `Spring Boot 3.5` `PostgreSQL` `Spring Security` `Lucene` `JUnit 5` `Vue 3`
 
 **GESCOM** · CRM for sales teams ([backend](https://github.com/guillermorejon/crm-backend) · [frontend](https://github.com/guillermorejon/crm-frontend))
