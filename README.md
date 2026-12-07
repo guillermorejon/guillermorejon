@@ -14,9 +14,9 @@ Before code I worked in audiovisual production and event coordination, so I'm us
 
 #### Featured projects
 
-**[desk-app-backend](https://github.com/guillermorejon/desk-app-backend)** · Desk-booking REST API
-Built during the last months of my backend internship. Vertical modules (reservation, desk, office, user), each split into domain, application and infrastructure, with Value Objects, domain events and ports and adapters. Sign-in with Microsoft Entra ID (OAuth2 / OIDC), user sync with Microsoft Graph, user search with Apache Lucene, and unit and integration tests with JUnit 5 and Mockito.
-`Java 21` `Spring Boot 3.5` `PostgreSQL` `Spring Security` `Lucene` `JUnit 5`
+**Desk App** · Desk-booking app ([backend](https://github.com/guillermorejon/desk-app-backend) · [frontend](https://github.com/guillermorejon/desk-app-frontend))
+Built during the last months of my backend internship. Vertical modules (reservation, desk, office, user), each split into domain, application and infrastructure, with Value Objects, domain events and ports and adapters. Sign-in with Microsoft Entra ID (OAuth2 / OIDC), user sync with Microsoft Graph, user search with Apache Lucene, and unit and integration tests with JUnit 5 and Mockito. The frontend is Vue 3 and TypeScript, where I contributed occasionally.
+`Java 21` `Spring Boot 3.5` `PostgreSQL` `Spring Security` `Lucene` `JUnit 5` `Vue 3`
 
 **GESCOM** · CRM for sales teams ([backend](https://github.com/guillermorejon/crm-backend) · [frontend](https://github.com/guillermorejon/crm-frontend))
 Final project of my master's degree (Jun – Jul 2025), built as a team where I was the technical lead. Spring Boot REST API with JWT in an `httpOnly` cookie and MySQL, plus an Angular 19 frontend, all running with Docker.
